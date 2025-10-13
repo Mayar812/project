@@ -1,0 +1,158 @@
+/* 🌸 General Page Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5e9e0; /* soft beige background */
+  color: #5a3e36; /* warm brown text */
+  margin: 0;
+  padding: 0;
+}
+
+/* 🌿 Navigation Bar */
+nav {
+  background-color: #d8b4a0; /* soft brown/pink tone */
+  text-align: center;
+  padding: 15px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #5a3e36;
+}
+
+/* 🌸 Header */
+header h1 {
+  text-align: center;
+  margin-top: 30px;
+  color: #4c2e26;
+  font-size: 2rem;
+}
+
+/* 🌼 Hero Section (Home Page) */
+.hero {
+  text-align: center;
+  padding: 40px;
+}
+
+/* Profile picture (circle style) */
+.profile-pic {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #d8b4a0;
+  margin-bottom: 20px;
+}
+.hero-image {
+  flex: 1;
+  text-align: center; /* move image to right side */
+}
+
+/* Home page text */
+.hero h3 {
+  font-size: 1.8rem;
+  color: #4c2e26;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  width: 60;
+  margin: 10px auto;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #5a3e36;
+}
+
+
+/* 🌿 Sections (About & Contact Pages) */
+section {
+  margin: 30px auto;
+  width: 80%;
+  background-color: #fffaf7;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+section h2, section h3, section h4 {
+  color: #4c2e26;
+}
+
+/* 🌷 Lists */
+ul {
+  list-style-type: circle;
+  padding-left: 20px;
+}
+
+li {
+  margin: 5px 0;
+  color: #5a3e36;
+}
+
+/* 🌸 Tables (About & Contact Pages) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  background-color: #fef6f2;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  border: 1px solid #d8b4a0;
+  padding: 10px;
+  color: #4c2e26;
+}
+td:hover{
+  background-color: #d8b4a0;
+}
+
+th {
+  background-color: #d8b4a0;
+  color: white;
+}
+
+/* 🌼 Contact Page Icons */
+table img {
+  vertical-align: middle;
+  margin-right: 10px;
+  border-radius: 10%;
+}
+
+/* 🌸 Footer */
+footer {
+  text-align: center;
+  background-color: #d8b4a0;
+  color: white;
+  padding: 15px 0;
+  margin-top: 30px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* 🌷 Responsive Design (Mobile) */
+@media (max-width: 768px) {
+  .hero p {
+    width: 90%;
+  }
+
+  section {
+    width: 90%;
+  }
+
+  table, th, td {
+    font-size: 0.9rem;
+  }
+
+  .profile-pic {
+    width: 150px;
+    height: 150px;
+  }
+}
